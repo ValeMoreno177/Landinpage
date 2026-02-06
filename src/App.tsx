@@ -13,7 +13,7 @@ function App() {
       <section className='bg-Navy-850 p-6 h-105 relative'>
         <Header />
         <img 
-          src="/images/public/images/illustration-intro.png" 
+          src="/images/illustration-intro.png" 
           alt="intro ilustartion" 
           className='relative z-10 mt-12'
         />
