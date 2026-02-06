@@ -32,7 +32,7 @@ const features: Feature[] = [
 
 export const Features = () => {
   return (
-    <div className='flex flex-col gap-20 mt-[140px]'>
+    <div className='flex flex-col gap-20 mt-35'>
       {
         features.map(({title, description, iconUrl}: Feature) => (
           <div key={title} className='flex flex-col items-center text-center'>
