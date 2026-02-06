@@ -8,12 +8,12 @@ import {
 
 function App() {
   return(
-    <main className='w-[375px] m-auto'>
+    <main className='w-93.75 m-auto'>
 
-      <section className='bg-Navy-850 p-6 h-[420px] relative'>
+      <section className='bg-Navy-850 p-6 h-105 relative'>
         <Header />
         <img 
-          src="/images/ilustration-intro.png" 
+          src="/images/public/images/illustration-intro.png" 
           alt="intro ilustartion" 
           className='relative z-10 mt-12'
         />
