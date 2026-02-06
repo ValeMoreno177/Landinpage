@@ -1,15 +1,38 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import {
+  Header,
+  Hero,
+  Features,
+  MoreInformation,
+  Testimonials,
+} from './components'
 
 function App() {
-  const [count, setCount] = useState(0)
+  return(
+    <main className='w-[375px] m-auto'>
 
-  return (
-    <>
-      <h1>CodingTube</h1>
-    </>
+      <section className='bg-Navy-850 p-6 h-[420px] relative'>
+        <Header />
+        <img 
+          src="/images/ilustration-intro.png" 
+          alt="intro ilustartion" 
+          className='relative z-10 mt-12'
+        />
+
+        <img
+          className='absolute bottom-0 left-0'
+          src="/images/bg-curvy-mobile.svg"
+          alt="bg curvy mobile"
+        />
+      </section>
+
+      <section className='bg-Navy-900 p-6'>
+
+      </section>
+        <Hero />
+        <Features />
+        <MoreInformation />
+        <Testimonials />
+    </main>
   )
 }
 
