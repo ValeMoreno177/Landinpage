@@ -13,13 +13,13 @@ function App() {
   return (
     <main className='m-auto'>
       
-      <section className='bg-Navy-850 p-6 h-[420px] relative md:h-[640px]'>
+      <section className='bg-Navy-850 p-6 h-105 relative md:h-160'>
         <Header />
         
         <img
           src="/images/illustration-intro.png"
           alt="intro illustration"
-          className='relative z-10 mt-12 w-[320px] md:w-[450px] mx-auto'
+          className='relative z-10 mt-12 w-[320px] md:w-112.5 mx-auto'
         />
         
         <img
@@ -34,7 +34,7 @@ function App() {
         />
       </section>
 
-      <section className='bg-Navy-900 p-6 pb-[300px]'>
+      <section className='bg-Navy-900 p-6 pb-75'>
         <Hero />
         <Features />
         <MoreInformation />

@@ -44,7 +44,7 @@ export const Form = () => {
           value={inputValue}
         />
         {
-          error && (<p className='text-Red-500 text-sm mt-[-12px]'>Please provide an valid Email</p>)
+          error && (<p className='text-Red-500 text-sm -mt-3'>Please provide an valid Email</p>)
         }
         
         <Button styles='xl:w-[200px]' text='Get Started For Free' />
