@@ -27,10 +27,9 @@
   --color-White: hsl(0, 0%, 100%);
 
   --font-Raleway: "Raleway";
-  --font-Raleway: "Open Sans";
+  --font-Open-Sans: "Open Sans";
 }
 
-body {
+body{
   @apply font-Open-Sans bg-Navy-900 text-White
 }
-
